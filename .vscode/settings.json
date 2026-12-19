@@ -1,0 +1,18 @@
+{
+  "terminal.integrated.env.windows": {
+    "CARGO_HOME": "${workspaceFolder}\\.cargo-home",
+    "TEMP": "${workspaceFolder}\\.tmp",
+    "TMP": "${workspaceFolder}\\.tmp",
+    "PATH": "${env:USERPROFILE}\\.cargo\\bin;${env:PATH}"
+  },
+  "rust-analyzer.server.extraEnv": {
+    "CARGO_HOME": "${workspaceFolder}\\.cargo-home",
+    "TEMP": "${workspaceFolder}\\.tmp",
+    "TMP": "${workspaceFolder}\\.tmp"
+  },
+  "files.exclude": {
+    ".cargo-home": true,
+    ".tmp": true,
+    "target": true
+  }
+}
